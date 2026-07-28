@@ -1,0 +1,6 @@
+node_modules
+npm-debug.log
+config.local.js
+*.log
+.DS_Store
+.git

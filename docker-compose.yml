@@ -1,0 +1,16 @@
+services:
+  smart-stream-filter:
+    build: .
+    container_name: smart-stream-filter
+    restart: unless-stopped
+    ports:
+      - "7010:7010"
+    environment:
+      - PORT=7010
+    volumes:
+      # Bind-mount the whole app dir so code changes need only a restart, not a
+      # rebuild: `scp` the changed file, then `docker compose restart`.
+      - .:/app
+      # Keep the image's node_modules (the host dir has none) — this anonymous
+      # volume shadows node_modules back in on top of the bind mount above.
+      - /app/node_modules

@@ -1,0 +1,17 @@
+{
+  "name": "stremio-smart-addon",
+  "version": "0.1.0",
+  "description": "Meta stream add-on for Stremio: fans out to upstream add-ons, validates streams (direct link + debrid cache check), and returns only ones that will actually play.",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js",
+    "dev": "nodemon index.js"
+  },
+  "dependencies": {
+    "stremio-addon-sdk": "^1.6.10"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

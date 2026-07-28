@@ -1,0 +1,10 @@
+# Private config — holds your Real-Debrid key and add-on URLs. NEVER commit.
+config.local.js
+
+# Dependencies
+node_modules/
+
+# Logs / OS cruft
+*.log
+npm-debug.log*
+.DS_Store
